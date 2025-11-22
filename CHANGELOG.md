@@ -1,2 +1,2 @@
 - 2025-11-13 Uploaded Project Proposal PDF (Khushleen Kaur)
-- 2025-11-21 Uploaded original dataset (Khushleen Kaur)
+- 2025-11-21 Uploaded original dataset, created main project and individual member notebooks (Khushleen Kaur)
