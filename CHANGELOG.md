@@ -1,2 +1,3 @@
 - 2025-11-13 Uploaded Project Proposal PDF (Khushleen Kaur)
 - 2025-11-21 Uploaded original dataset, created main project and individual member notebooks (Khushleen Kaur)
+- 2025-12-03 Conducted some data exploration (columns names and data types) in invidual notebook. Edited main notebook to contain outline of report, loaded libraries, loaded dataset and cleaned column names (Khushleen Kaur)
