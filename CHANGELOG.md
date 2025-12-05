@@ -1,4 +1,5 @@
 - 2025-11-13 Uploaded Project Proposal PDF (Khushleen Kaur)
 - 2025-11-21 Uploaded original dataset, created main project and individual member notebooks (Khushleen Kaur)
 - 2025-12-03 Conducted some data exploration (columns names and data types) in invidual notebook. Edited main notebook to contain outline of report, loaded libraries, loaded dataset and cleaned column names (Khushleen Kaur)
-- 2025-12-04 Conducted some data exploration (variable counts and distributions) in individual notebook. Completed the Introduction and Guiding Questions section and cleaned up and moved the code into the Data Import and Preparation/Cleaning section in main notebook.
+- 2025-12-04 Conducted some data exploration (variable counts and distributions) in individual notebook. Completed the Introduction and Guiding Questions section and cleaned up and moved the code into the Data Import and Preparation/Cleaning section in main notebook. (Aida Mohasesi)
+- 2025-12-05 Continued data cleaning by checking for columns with large amount of missing data (this section was written by Aida), dropping these columns and those irrelevant to our research questions, reformatting some columns to make analysis easier, and evaluating null values. (Khushleen Kaur)
