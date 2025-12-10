@@ -8,5 +8,5 @@
 - 2025-12-06 Added exploration visualizations for initial distributions and spread for Question 1 to main notebook. Added supplementary analysis graphs to individual notebook for ask-valuation ratio comparisions with equity. (Khushleen Kaur)
 - 2025-12-09 Added code to display the summary statistics per column in the data cleaning section, added commentary throughout section 2 to explain all steps we took to clean the data, and added explanations for each plot under questions 2 and 3 in the main notebook (Aida Mohasesi) 
 - 2025-12-09 Added code to further analysis of section 3.1 data given boxplot trends into main and personal notebook. Added analysis comments for each graph and reflections. Re-formatted analysis structure for easier comprehension. (Khushleen Kaur)
-- 2025-12-10 Added assumptions, limitations and overall conclusions of our exploration to main notebook. Added PDF file for project submission. (Khushleen Kaur)
+- 2025-12-10 Added assumptions, limitations and overall conclusions of our exploration to main notebook (Khushleen Kaur)
 - 2025-12-10 Fixed headings, added spacing under question 1 explanations for readability, and fixed typos and formatting in the main notebook (Aida Mohasesi) 
